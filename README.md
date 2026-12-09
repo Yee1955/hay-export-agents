@@ -1,21 +1,13 @@
 # Hay Export Agents
 
-A proof of concept for an oaten hay exporter, built with **Microsoft Agent Framework**, **Codex**, and **MCP**.
-Give the CEO agent an instruction, review its plan, and watch the approved tasks run in separate threads. All company data is synthetic.
-
 ## Watch the demo
 
-### Live app demo
+[![Play the Hay Export Agents demo](docs/hay-export-demo.jpg)](docs/hay-export-demo.mp4)
 
-https://github.com/user-attachments/assets/ca469711-55ae-4c59-a98a-21965375f203
+[▶ Watch the main demo (1:08, silent)](docs/hay-export-demo.mp4)
 
-The live run shows plan approval, agent handoffs, live tool calls, and the safety gate flagging a suspicious grower email. The agents reserve **380 t**, record an order for **120 t**, and flag **LOT-3** for re-drying. [Live demo MP4 (1:25, silent)](docs/hay-export-live-demo.mp4)
-
-### Animated overview
-
-[![Watch the animated overview of Hay Export Agents](docs/hay-export-demo.jpg)](docs/hay-export-demo.mp4)
-
-[Watch the overview (1:08, silent)](docs/hay-export-demo.mp4) to see how the agents plan an order, reserve stock, and buy the shortfall.
+A proof of concept for an oaten hay exporter, built with **Microsoft Agent Framework**, **Codex**, and **MCP**.
+Give the CEO agent an instruction, review its plan, and watch the approved tasks run in separate threads. All company data is synthetic.
 
 ## Quick start
 
@@ -42,6 +34,12 @@ For the terminal interface, run `python -m hayagents.team`. Run `pytest -q` to t
 2. **Approve the plan.** Independent tasks run in parallel. Dependent steps, such as reserving stock before buying the shortfall, stay together in one task.
 3. **Follow the work.** Each task has a Coordinator. The live cards show which agents are on turn and let you open tool calls to inspect their results.
 4. **Review the outcome.** Check task results, exceptions, and total token use. Open **Workspace details** to see the agents, shed stock, and grower inbox. For a blocked task, **Ask the CEO agent** starts a follow-up instruction.
+
+### Live app screenshots
+
+| Proposed plan | Live tool calls | Completed tasks |
+| --- | --- | --- |
+| [<img src="docs/live-plan.jpg" alt="Proposed plan" width="250">](docs/live-plan.jpg) | [<img src="docs/live-working.jpg" alt="Live tool calls" width="250">](docs/live-working.jpg) | [<img src="docs/live-done.jpg" alt="Completed tasks" width="250">](docs/live-done.jpg) |
 
 ## Architecture
 
