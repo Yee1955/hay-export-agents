@@ -2,9 +2,7 @@
 
 ## Watch the demo
 
-[![Play the Hay Export Agents demo](docs/hay-export-demo.jpg)](docs/hay-export-demo.mp4)
-
-[▶ Watch the main demo (1:08, silent)](docs/hay-export-demo.mp4)
+![Hay Export Agents planning and completing an export order](docs/hay-export-demo.gif)
 
 A proof of concept for an oaten hay exporter, built with **Microsoft Agent Framework**, **Codex**, and **MCP**.
 Give the CEO agent an instruction, review its plan, and watch the approved tasks run in separate threads. All company data is synthetic.
