@@ -13,9 +13,9 @@ The live run shows plan approval, agent handoffs, live tool calls, and the safet
 
 ### Animated overview
 
-https://github.com/user-attachments/assets/3e0f04d0-8807-4ec4-add8-d5aaf1d43e16
+[![Watch the animated overview of Hay Export Agents](docs/hay-export-demo.jpg)](docs/hay-export-demo.mp4)
 
-See how an instruction moves through the system, from approval and agent assignment to safety checks and the final report. [Animated overview MP4 (1:33, silent)](docs/hay-export-demo.mp4)
+[Watch the overview (1:08, silent)](docs/hay-export-demo.mp4) to see how the agents plan an order, reserve stock, and buy the shortfall.
 
 ## Quick start
 
